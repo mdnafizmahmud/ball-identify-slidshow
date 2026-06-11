@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.slidshow-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  background: rgb(243, 229, 213);
+}
+
+.slidshow-elements {
+  position: relative;
+}
+
+.slidshow-element {
+  position: absolute;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.6s;
+}
+
+.slidshow-element i,
+h1 {
+  font-size: 9rem;
+  color: coral;
+}
+
+.slidshow-element i {
+  margin-bottom: 8rem;
+}
+
+.slidshow-element.current {
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0.6s;
+}
