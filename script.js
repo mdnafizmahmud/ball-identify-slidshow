@@ -1,7 +1,7 @@
 const slidshowElements = document.querySelectorAll(".slidshow-element");
 
 let countElements = 1;
-
+//
 setInterval(() => {
   const currentElement = document.querySelector(".current");
 
